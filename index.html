@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="hi" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ============ SEO — EDIT once your domain and final copy are confirmed ============ -->
+  <title>Aayurvira Wellness | आयुर्वेदिक वेलनेस — ऑनलाइन ऑर्डर करें</title>
+  <meta name="description" content="Aayurvira Wellness — सोच-समझकर बनाए गए आयुर्वेदिक वेलनेस उत्पाद। जानें इनमें क्या है, इस्तेमाल कैसे करें, और कुछ आसान चरणों में ऑनलाइन ऑर्डर करें।">
+  <!-- Replace https://www.example.com with your real domain -->
+  <link rel="canonical" href="https://www.example.com/">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0F4D2A">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Aayurvira Wellness">
+  <meta property="og:title" content="Aayurvira Wellness | आयुर्वेदिक वेलनेस">
+  <meta property="og:description" content="जानें Aayurvira Wellness उत्पादों में क्या है और कुछ आसान चरणों में ऑनलाइन ऑर्डर करें।">
+  <meta property="og:url" content="https://www.example.com/">
+  <meta property="og:image" content="https://www.example.com/assets/other/og-image.jpg">
+  <meta property="og:locale" content="hi_IN">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Halant:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">मुख्य सामग्री पर जाएँ</a>
+
+<!-- ============ ANNOUNCEMENT BAR (editable) ============ -->
+<div class="announce" role="region" aria-label="घोषणा">
+  <p>Aayurvira Wellness &middot; सोच-समझकर बनाया गया आयुर्वेदिक वेलनेस</p>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="header">
+  <div class="wrap header__inner">
+    <a href="#home" class="brand" aria-label="Aayurvira Wellness — होम">
+      <!-- Logo file: assets/logo/aayurvira-logo.png (text wordmark shows until it exists) -->
+      <img class="brand__logo" data-src="assets/logo/aayurvira-logo.png" alt="Aayurvira Wellness लोगो" width="180" height="48">
+      <span class="brand__text" aria-hidden="true">
+        <span class="brand__name">Aayurvira</span>
+        <span class="brand__sub">आयुर्वेदिक वेलनेस</span>
+      </span>
+    </a>
+
+    <nav class="nav" id="site-nav" aria-label="मुख्य मेनू">
+      <ul class="nav__list">
+        <li><a href="#home" class="nav__link">होम</a></li>
+        <li><a href="#about" class="nav__link">हमारे बारे में</a></li>
+        <li><a href="#ingredients" class="nav__link">सामग्री</a></li>
+        <li><a href="#product-view" class="nav__link">उत्पाद</a></li>
+        <li><a href="#order" class="nav__link">पूछताछ</a></li>
+        <li><a href="#faq" class="nav__link">सवाल-जवाब</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__actions">
+      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="मेनू खोलें">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ 1. HERO BANNER ============ -->
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    <!-- Hero: brand copy + poster (assets/banners/hero-poster.jpg, supplied by the owner).
+         -->
+    <div class="hero__banner">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <span class="hero__eyebrow">Aayurvira Wellness</span>
+          <h1 class="hero__title" id="hero-title">आयुर्वेदिक वेलनेस, <span>प्रकृति की सामग्री से</span></h1>
+          <p class="hero__lead">पारंपरिक जड़ी-बूटियों वाली सामग्री, पूरी पारदर्शिता के साथ। अपनी जानकारी दें, हमारी टीम आपसे संपर्क करेगी।</p>
+          <div class="hero__ctas">
+            <a href="#order" class="btn btn--orange">अभी पूछताछ करें</a>
+            <a href="#ingredients" class="btn hero__btn-ghost">सामग्री देखें</a>
+          </div>
+        </div>
+        <figure class="hero__poster">
+          <img src="assets/banners/hero-poster.jpg" width="864" height="1152" fetchpriority="high"
+               alt="हिंदी पोस्टर, जो पूछता है कि क्या आपके बच्चे को चलने, उठने या बैठने में परेशानी होती है; इसमें पैरों की कमज़ोरी, बैठने के लिए सहारे की ज़रूरत, लड़खड़ाकर चलना, मांसपेशियों में जकड़न और धीमा शारीरिक विकास लिखा है, और माता-पिता लेग ब्रेस पहने बच्चे को चलने में मदद कर रहे हैं">
+        </figure>
+      </div>
+    </div>
+    <div class="hero__strip">
+      <div class="wrap hero__strip-inner">
+        <div class="hero__deal">
+          <span class="pill pill--orange" id="hero-pill">आयुर्वेदिक वेलनेस</span>
+          <span class="hero__deal-text">सामग्री की पूरी जानकारी &middot; 1 मिनट में पूछताछ</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 2. WHY AAYURVIRA (reference: image cards with badge + title + icon row) ============ -->
+  <section class="section section--leaf" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <header class="head reveal">
+        <span class="pill pill--soft">Aayurvira क्यों</span>
+        <h2 class="title" id="about-title">आयुर्वेदिक वेलनेस, जिसे आप <span class="hl">समझ सकें</span></h2>
+        <!-- EDIT: replace with your factual brand story. Do not add history or credentials you can't verify. -->
+        <p class="lead">Aayurvira Wellness एक आयुर्वेदिक वेलनेस ब्रांड है। हम सोच-समझकर उत्पाद तैयार करते हैं और साफ़-साफ़ बताते हैं कि उनमें क्या है।</p>
+      </header>
+
+      <div class="why-grid">
+        <article class="why-card reveal">
+          <figure class="media why-card__img why-card__img--product" data-label="Neuro Vira सिरप" data-file="assets/products/1.jpeg" data-hint="उत्पाद की फ़ोटो">
+            <img data-src="assets/products/1.jpeg" alt="Aayurvira Wellness का Neuro Vira आयुर्वेदिक सिरप, सफ़ेद लेबल वाली 200 ml की भूरी बोतल" width="1086" height="1448" loading="lazy">
+            <span class="why-card__badge">#1</span>
+            <h3 class="why-card__title">आयुर्वेद से जुड़ा</h3>
+          </figure>
+          <div class="why-card__copy">
+            <span class="icon-dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 21c0-8 4-14 14-16-1 9-6 14-14 16zm0 0l7-7"/></svg></span>
+            <p>हमारे उत्पादों में पारंपरिक आयुर्वेदिक पद्धति की सामग्री इस्तेमाल होती है।</p>
+          </div>
+        </article>
+        <article class="why-card reveal">
+          <figure class="media why-card__img why-card__img--product" data-label="Neuro Vira पाउडर" data-file="assets/products/2.jpeg" data-hint="उत्पाद की फ़ोटो">
+            <img data-src="assets/products/2.jpeg" alt="Aayurvira Wellness का Neuro Vira आयुर्वेदिक पाउडर, लेबल वाला 100 gm का सफ़ेद जार" width="1205" height="1305" loading="lazy">
+            <span class="why-card__badge">#2</span>
+            <h3 class="why-card__title">सामग्री, जिसे आप पढ़ सकें</h3>
+          </figure>
+          <div class="why-card__copy">
+            <span class="icon-dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span>
+            <p>हर सामग्री पैक पर और इस पेज पर लिखी है।</p>
+          </div>
+        </article>
+        <article class="why-card reveal">
+          <figure class="media why-card__img why-card__img--product" data-label="Neuro Vira नाभि तेल" data-file="assets/products/3.jpeg" data-hint="उत्पाद की फ़ोटो">
+            <img data-src="assets/products/3.jpeg" alt="Aayurvira Wellness का Neuro Vira आयुर्वेदिक नाभि तेल, लेबल वाली 30 ml की सफ़ेद ड्रॉपर बोतल" width="1177" height="1337" loading="lazy">
+            <span class="why-card__badge">#3</span>
+            <h3 class="why-card__title">रोज़ की दिनचर्या के लिए</h3>
+          </figure>
+          <div class="why-card__copy">
+            <span class="icon-dot" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <p>आपके दिन में आसानी से शामिल हो जाए। लेबल पर दिए निर्देशों का पालन करें।</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 3b. SIX-STEP AWARENESS JOURNEY (educational, not a diagnosis) ============ -->
+  <div class="aware" id="awareness">
+    <nav class="stepnav" aria-label="जागरूकता के छह चरण">
+      <ol class="stepnav__list">
+        <li><a href="#step-signs" class="stepnav__link" data-step="step-signs"><span class="stepnav__num">01</span><span class="stepnav__label">Signs</span></a></li>
+        <li><a href="#step-milestones" class="stepnav__link" data-step="step-milestones"><span class="stepnav__num">02</span><span class="stepnav__label">Milestones</span></a></li>
+        <li><a href="#step-cpdmd" class="stepnav__link" data-step="step-cpdmd"><span class="stepnav__num">03</span><span class="stepnav__label">CP vs DMD</span></a></li>
+        <li><a href="#step-day" class="stepnav__link" data-step="step-day"><span class="stepnav__num">04</span><span class="stepnav__label">Mother's Day</span></a></li>
+        <li><a href="#step-early" class="stepnav__link" data-step="step-early"><span class="stepnav__num">05</span><span class="stepnav__label">Early Attention</span></a></li>
+        <li><a href="#step-care" class="stepnav__link" data-step="step-care"><span class="stepnav__num">06</span><span class="stepnav__label">Care Options</span></a></li>
+      </ol>
+    </nav>
+
+    <p class="aware__note" role="note"><strong>ज़रूरी सूचना:</strong> यह जानकारी सिर्फ़ जागरूकता के लिए है। यह Diagnosis या इलाज की सलाह नहीं है। अपने बच्चे के बारे में कोई भी फ़ैसला Pediatrician या Pediatric Neurologist की सलाह से ही लें।</p>
+
+    <!-- STEP 01 — SIGNS -->
+    <section class="step step--signs" id="step-signs" aria-labelledby="step-signs-title">
+      <div class="wrap">
+        <header class="head reveal">
+          <span class="step__badge">Step 01</span>
+          <h2 class="title" id="step-signs-title">बाकी बच्चे दौड़ रहे हैं… और आपका बच्चा <span class="hl">एक कदम</span> के लिए तरस रहा है?</h2>
+          <p class="lead">Cerebral Palsy (CP) और Duchenne Muscular Dystrophy (DMD) में चलने-फिरने और शारीरिक गतिविधियों में कठिनाइयाँ दिखाई दे सकती हैं।</p>
+        </header>
+        <div class="sign-grid">
+          <article class="sign-card reveal">
+            <figure class="media sign-card__img" data-label="Sign 01" data-file="assets/signs/sign-01.avif" data-hint="चौकोर फ़ोटो">
+              <img data-src="assets/signs/sign-01.avif" alt="माँ के साथ घर में पंजों के बल चलता बच्चा" width="1254" height="1254" loading="lazy">
+              <span class="sign-card__tag sign-card__tag--cp">CP</span>
+            </figure>
+            <div class="sign-card__body">
+              <span class="sign-card__num">Sign 01</span>
+              <h3>पंजों के बल चलना</h3>
+              <p>एड़ी ज़मीन पर नहीं टिकती, बच्चा उंगलियों पर चलता है।</p>
+            </div>
+          </article>
+          <article class="sign-card reveal">
+            <figure class="media sign-card__img" data-label="Sign 02" data-file="assets/signs/sign-02.avif" data-hint="चौकोर फ़ोटो">
+              <img data-src="assets/signs/sign-02.avif" alt="Rehab room में सहारे से कदम रखता बच्चा" width="1254" height="1254" loading="lazy">
+              <span class="sign-card__tag sign-card__tag--cp">CP</span>
+            </figure>
+            <div class="sign-card__body">
+              <span class="sign-card__num">Sign 02</span>
+              <h3>पैर कैंची की तरह क्रॉस होना</h3>
+              <p>चलते वक्त घुटने आपस में टकराते हैं, पैर एक-दूसरे में फंसते हैं।</p>
+            </div>
+          </article>
+          <article class="sign-card reveal">
+            <figure class="media sign-card__img" data-label="Sign 03" data-file="assets/signs/sign-03.jpg" data-hint="चौकोर फ़ोटो">
+              <img data-src="assets/signs/sign-03.jpg" alt="बच्चे को कपड़े पहनाने में मदद करती माँ" width="1254" height="1254" loading="lazy">
+              <span class="sign-card__tag sign-card__tag--cp">CP</span>
+            </figure>
+            <div class="sign-card__body">
+              <span class="sign-card__num">Sign 03</span>
+              <h3>हाथ-पैर अकड़े हुए</h3>
+              <p>मांसपेशियां सख्त महसूस होती हैं, कपड़े पहनाने में भी मुश्किल हो सकती है।</p>
+            </div>
+          </article>
+          <article class="sign-card reveal">
+            <figure class="media sign-card__img" data-label="Sign 04" data-file="assets/signs/sign-04.avif" data-hint="चौकोर फ़ोटो">
+              <img data-src="assets/signs/sign-04.avif" alt="छोटे बच्चे के साथ खेलते पिता" width="1254" height="1254" loading="lazy">
+              <span class="sign-card__tag sign-card__tag--cp">CP</span>
+            </figure>
+            <div class="sign-card__body">
+              <span class="sign-card__num">Sign 04</span>
+              <h3>बैठना और खड़ा होना देर से</h3>
+              <p>बच्चे को गर्दन संभालने, बैठने या सहारे के बिना खड़े होने में देरी हो सकती है।</p>
+            </div>
+          </article>
+          <article class="sign-card reveal">
+            <figure class="media sign-card__img" data-label="Sign 05" data-file="assets/signs/sign-05.avif" data-hint="चौकोर फ़ोटो">
+              <img data-src="assets/signs/sign-05.avif" alt="लिविंग रूम में हाथों के सहारे खड़ा होता बच्चा" width="1254" height="1254" loading="lazy">
+              <span class="sign-card__tag sign-card__tag--dmd">DMD</span>
+            </figure>
+            <div class="sign-card__body">
+              <span class="sign-card__num">Sign 05</span>
+              <h3>ज़मीन से उठते वक्त हाथ घुटनों पर रखना</h3>
+              <p>उठते समय बच्चा अपने हाथों से जांघों को धकेलकर खड़ा होता है। इसे Gowers' Sign कहा जाता है।</p>
+            </div>
+          </article>
+          <article class="sign-card reveal">
+            <figure class="media sign-card__img" data-label="Sign 06" data-file="assets/signs/sign-06.avif" data-hint="चौकोर फ़ोटो">
+              <img data-src="assets/signs/sign-06.avif" alt="बच्चे की पिंडली देखते देखभाल करने वाले" width="1254" height="1254" loading="lazy">
+              <span class="sign-card__tag sign-card__tag--dmd">DMD</span>
+            </figure>
+            <div class="sign-card__body">
+              <span class="sign-card__num">Sign 06</span>
+              <h3>पिंडलियां मोटी, पर कमज़ोर</h3>
+              <p>पिंडलियां आकार में बड़ी दिख सकती हैं, लेकिन मांसपेशियों की वास्तविक ताकत कम हो सकती है।</p>
+            </div>
+          </article>
+          <article class="sign-card reveal">
+            <figure class="media sign-card__img" data-label="Sign 07" data-file="assets/signs/sign-07.avif" data-hint="चौकोर फ़ोटो">
+              <img data-src="assets/signs/sign-07.avif" alt="स्कूल के गलियारे में चलता बच्चा" width="1254" height="1254" loading="lazy">
+              <span class="sign-card__tag sign-card__tag--dmd">DMD</span>
+            </figure>
+            <div class="sign-card__body">
+              <span class="sign-card__num">Sign 07</span>
+              <h3>डगमगाती चाल</h3>
+              <p>चलते समय कमर हिलना और पेट आगे की ओर निकलना दिखाई दे सकता है।</p>
+            </div>
+          </article>
+          <article class="sign-card reveal">
+            <figure class="media sign-card__img" data-label="Sign 08" data-file="assets/signs/sign-08.avif" data-hint="चौकोर फ़ोटो">
+              <img data-src="assets/signs/sign-08.avif" alt="देखरेख में सीढ़ियां चढ़ता बच्चा" width="1254" height="1254" loading="lazy">
+              <span class="sign-card__tag sign-card__tag--dmd">DMD</span>
+            </figure>
+            <div class="sign-card__body">
+              <span class="sign-card__num">Sign 08</span>
+              <h3>सीढ़ियां चढ़ने में कठिनाई</h3>
+              <p>सीढ़ियां चढ़ने, दौड़ने या कूदने में कठिनाई हो सकती है।</p>
+            </div>
+          </article>
+          <article class="sign-card reveal">
+            <figure class="media sign-card__img" data-label="Sign 09" data-file="assets/signs/sign-09.avif" data-hint="चौकोर फ़ोटो">
+              <img data-src="assets/signs/sign-09.avif" alt="छिले घुटने पर दवा लगवाता बच्चा" width="1254" height="1254" loading="lazy">
+              <span class="sign-card__tag sign-card__tag--both">CP / DMD</span>
+            </figure>
+            <div class="sign-card__body">
+              <span class="sign-card__num">Sign 09</span>
+              <h3>बार-बार गिरना</h3>
+              <p>चलते या खेलते समय बार-बार गिरना और संतुलन बनाए रखने में परेशानी।</p>
+            </div>
+          </article>
+          <article class="sign-card reveal">
+            <figure class="media sign-card__img" data-label="Sign 10" data-file="assets/signs/sign-10.avif" data-hint="चौकोर फ़ोटो">
+              <img data-src="assets/signs/sign-10.avif" alt="शहर में माता-पिता के साथ चलता बच्चा" width="1254" height="1254" loading="lazy">
+              <span class="sign-card__tag sign-card__tag--both">CP / DMD</span>
+            </figure>
+            <div class="sign-card__body">
+              <span class="sign-card__num">Sign 10</span>
+              <h3>थोड़ा चलते ही थक जाना</h3>
+              <p>थोड़ी दूरी चलने के बाद थकान महसूस होना और बार-बार गोद में उठाने के लिए कहना।</p>
+            </div>
+          </article>
+        </div>
+        <p class="step__small">इनमें से कोई एक संकेत होने का मतलब यह नहीं कि बच्चे को CP या DMD है — कई संकेतों के दूसरे कारण भी हो सकते हैं। सही जानकारी सिर्फ़ डॉक्टर की जांच से मिलती है।</p>
+        <div class="step__cta"><a href="#step-milestones" class="btn btn--orange">अगला चरण देखें</a></div>
+      </div>
+    </section>
+
+    <!-- STEP 02 — MILESTONES -->
+    <section class="step step--miles" id="step-milestones" aria-labelledby="step-miles-title">
+      <div class="wrap">
+        <header class="head reveal">
+          <span class="step__badge">Step 02</span>
+          <h2 class="title" id="step-miles-title">आपका बच्चा इनमें से <span class="hl">क्या नहीं कर पाता?</span></h2>
+          <p class="lead">जो नहीं कर पाता, उस पर Tap करें।</p>
+        </header>
+        <div class="miles reveal">
+          <div class="miles__bar">
+            <p class="miles__hint">Milestones पर Tap करें — अपने बच्चे के विकास से जुड़ी चिंताओं को पहचानें।</p>
+            <div class="miles__tools">
+              <span class="miles__count" aria-live="polite"><strong id="mile-count">0</strong> / 6 चुने गए</span>
+              <button type="button" class="btn btn--ghost-green miles__reset" id="mile-reset">Reset</button>
+            </div>
+          </div>
+          <ul class="mile-grid" id="mile-grid">
+          <li><button type="button" class="mile" aria-pressed="false">
+            <span class="mile__check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span>
+            <span class="mile__age">4 महीने</span>
+            <span class="mile__item">गर्दन संभालना</span>
+            <span class="mile__item">पेट के बल लेटकर सिर उठाना</span>
+          </button></li>
+          <li><button type="button" class="mile" aria-pressed="false">
+            <span class="mile__check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span>
+            <span class="mile__age">8 महीने</span>
+            <span class="mile__item">बिना सहारे बैठना</span>
+            <span class="mile__item">कुछ देर अपने आप बैठना</span>
+          </button></li>
+          <li><button type="button" class="mile" aria-pressed="false">
+            <span class="mile__check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span>
+            <span class="mile__age">12 महीने</span>
+            <span class="mile__item">सहारे से खड़ा होना</span>
+            <span class="mile__item">Furniture पकड़कर खड़े होना</span>
+          </button></li>
+          <li><button type="button" class="mile" aria-pressed="false">
+            <span class="mile__check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span>
+            <span class="mile__age">18 महीने</span>
+            <span class="mile__item">अपने आप चलना</span>
+            <span class="mile__item">बिना पकड़े कुछ कदम चलना</span>
+          </button></li>
+          <li><button type="button" class="mile" aria-pressed="false">
+            <span class="mile__check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span>
+            <span class="mile__age">3 साल</span>
+            <span class="mile__item">दौड़ना, सीढ़ी चढ़ना</span>
+            <span class="mile__item">बिना बार-बार गिरे गतिविधियां करना</span>
+          </button></li>
+          <li><button type="button" class="mile" aria-pressed="false">
+            <span class="mile__check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span>
+            <span class="mile__age">5 साल</span>
+            <span class="mile__item">कूदना, एक पैर पर खड़ा होना</span>
+            <span class="mile__item">हमउम्र बच्चों के साथ खेलना</span>
+          </button></li>
+          </ul>
+          <p class="miles__disclaimer" role="note"><strong>ध्यान दें:</strong> ये सिर्फ Parents के लिए एक आसान Check है, Diagnosis नहीं। विकास में देरी या चिंता होने पर Pediatrician या Pediatric Neurologist से ज़रूर मिलें।</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 03 — CP vs DMD -->
+    <section class="step step--compare" id="step-cpdmd" aria-labelledby="step-cpdmd-title">
+      <div class="wrap">
+        <header class="head reveal">
+          <span class="step__badge">Step 03</span>
+          <h2 class="title" id="step-cpdmd-title">CP और DMD — दोनों अलग, <span class="hl">दोनों में चाल पर असर</span></h2>
+        </header>
+        <div class="cmp-grid">
+          <article class="cmp-card cmp-card--cp reveal">
+            <div class="cmp-card__head">
+              <span class="cmp-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 3 5 3 3 0 0 0 5 1V5a3 3 0 0 0-3-1zM15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-3 5 3 3 0 0 1-5 1"/></svg></span>
+              <div><span class="cmp-card__abbr">CP</span><h3>Cerebral Palsy</h3></div>
+            </div>
+            <ul>
+              <li>जन्म से पहले, जन्म के दौरान या उसके आसपास मस्तिष्क के विकास में समस्या या चोट से जुड़ी स्थिति।</li>
+              <li>लड़के और लड़कियां दोनों प्रभावित हो सकते हैं।</li>
+              <li>मांसपेशियों में अकड़न (Spasticity) हो सकती है।</li>
+              <li>Balance और Coordination में दिक्कत हो सकती है।</li>
+              <li>Physiotherapy और नियमित विशेषज्ञ देखभाल महत्वपूर्ण हैं।</li>
+            </ul>
+          </article>
+          <article class="cmp-card cmp-card--dmd reveal">
+            <div class="cmp-card__head">
+              <span class="cmp-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3c0 4 10 5 10 9s-10 5-10 9M17 3c0 4-10 5-10 9s10 5 10 9M8 7h8M8 17h8"/></svg></span>
+              <div><span class="cmp-card__abbr">DMD</span><h3>Duchenne Muscular Dystrophy</h3></div>
+            </div>
+            <ul>
+              <li>Genetic condition — मुख्य रूप से लड़कों में दिखाई देती है।</li>
+              <li>लक्षण अक्सर शुरुआती बचपन में दिखाई देने लगते हैं।</li>
+              <li>मांसपेशियां धीरे-धीरे कमज़ोर होती जाती हैं।</li>
+              <li>CK Blood Test और Genetic Test से जांच में मदद मिलती है।</li>
+              <li>Specialist Doctor की देखरेख और Physiotherapy महत्वपूर्ण हैं।</li>
+            </ul>
+          </article>
+        </div>
+        <aside class="alert-box reveal" aria-labelledby="alert-title">
+          <h3 id="alert-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/></svg>तुरंत Doctor से मिलें अगर…</h3>
+          <ul>
+            <li>बच्चा पहले चलता था और अब उसकी ताकत या चलने की क्षमता कम हो रही है।</li>
+            <li>सांस लेने में दिक्कत हो रही है।</li>
+            <li>Fits / दौरे आते हैं।</li>
+            <li>विकास में स्पष्ट देरी है या अभी तक Diagnosis नहीं हुआ है।</li>
+          </ul>
+          <p class="alert-box__urgent"><strong>Emergency:</strong> अगर बच्चे को सांस लेने में ज़्यादा तकलीफ़ हो, या दौरा 5 मिनट से ज़्यादा चले या रुक न रहा हो, तो इंतज़ार न करें — तुरंत <strong>108</strong> पर कॉल करें या नज़दीकी अस्पताल की Emergency में ले जाएं।</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- STEP 04 — A MOTHER'S DAY -->
+    <section class="step step--day" id="step-day" aria-labelledby="step-day-title">
+      <div class="wrap wrap--narrow">
+        <header class="head reveal">
+          <span class="step__badge">Step 04</span>
+          <h2 class="title" id="step-day-title">बच्चा बड़ा हो रहा है… पर <span class="hl">गोद से उतर नहीं पा रहा</span></h2>
+          <p class="lead">एक माँ का दिन</p>
+        </header>
+        <ol class="day">
+          <li class="day__item reveal">
+            <span class="day__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span>
+            <div class="day__card">
+              <span class="day__time">सुबह 7 बजे</span>
+              <p>नहलाना, कपड़े पहनाना — अकड़े हाथ-पैरों के साथ हर काम में आधा घंटा।</p>
+            </div>
+          </li>
+          <li class="day__item reveal">
+            <span class="day__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10l8-5 8 5v9a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/><path d="M9 20v-6h6v6"/></svg></span>
+            <div class="day__card">
+              <span class="day__time">सुबह 9 बजे</span>
+              <p>गोद में उठाकर School या Therapy — कमर में दर्द, पर रुक नहीं सकते।</p>
+            </div>
+          </li>
+          <li class="day__item reveal">
+            <span class="day__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span>
+            <div class="day__card">
+              <span class="day__time">दोपहर</span>
+              <p>Physio Center के चक्कर, Exercises और बच्चे की देखभाल।</p>
+            </div>
+          </li>
+          <li class="day__item reveal">
+            <span class="day__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 18h18M6 18a6 6 0 0 1 12 0M12 6v2M5 10l1.5 1M19 10l-1.5 1"/></svg></span>
+            <div class="day__card">
+              <span class="day__time">शाम</span>
+              <p>बालकनी से दूसरे बच्चों को दौड़ते देखता है… और पूछता है, "मैं कब दौड़ूंगा?"</p>
+            </div>
+          </li>
+          <li class="day__item reveal">
+            <span class="day__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></span>
+            <div class="day__card">
+              <span class="day__time">रात</span>
+              <p>पैरों की मालिश, आराम की कोशिशें और माता-पिता की अधूरी नींद।</p>
+            </div>
+          </li>
+        </ol>
+        <blockquote class="day__quote reveal">
+          <p>"मुझे बस इतना चाहिए कि मेरा बच्चा एक दिन मेरा हाथ पकड़कर खुद चल सके।"</p>
+        </blockquote>
+        <p class="step__small step__small--center">यह कई परिवारों के अनुभवों पर आधारित एक सामान्य उदाहरण है, किसी एक व्यक्ति की कहानी नहीं।</p>
+      </div>
+    </section>
+
+    <!-- STEP 05 — EARLY ATTENTION -->
+    <section class="step step--early" id="step-early" aria-labelledby="step-early-title">
+      <div class="wrap">
+        <header class="head reveal">
+          <span class="step__badge step__badge--light">Step 05</span>
+          <h2 class="title title--light" id="step-early-title">"बड़ा होकर ठीक हो जाएगा"… इस इंतज़ार में <span class="hl">ज़रूरी देखभाल न टालें।</span></h2>
+          <p class="lead lead--light">समय पर जांच और सही देखभाल से परिवार को बेहतर योजना बनाने में मदद मिलती है।</p>
+        </header>
+        <div class="early-grid">
+          <article class="early-card reveal">
+            <div class="early-card__top"><span class="early-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="7" cy="7" r="3"/><circle cx="17" cy="17" r="3"/><path d="M9.2 9.2l5.6 5.6"/></svg></span><span class="early-card__num">01</span></div>
+            <h3>जोड़ों में अकड़न</h3>
+            <p>कुछ स्थितियों में मांसपेशियों की अकड़न और सीमित गतिविधि से Contractures विकसित हो सकते हैं।</p>
+          </article>
+          <article class="early-card reveal">
+            <div class="early-card__top"><span class="early-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="13" cy="4" r="2"/><path d="M10 22l2-7 3 3v4M8 12l3-4 3 2 3 1M11 8l-1 5"/></svg></span><span class="early-card__num">02</span></div>
+            <h3>चलने-फिरने में कठिनाई</h3>
+            <p>उचित देखभाल और Rehabilitation न मिलने पर दैनिक गतिविधियों में कठिनाई बढ़ सकती है।</p>
+          </article>
+          <article class="early-card reveal">
+            <div class="early-card__top"><span class="early-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2c-2 3 2 5 0 8s2 5 0 8 0 4 0 4"/><path d="M9 6h6M9 12h6M9 18h6"/></svg></span><span class="early-card__num">03</span></div>
+            <h3>रीढ़ और Posture की समस्या</h3>
+            <p>कुछ बच्चों में गलत Posture या मांसपेशियों के असंतुलन से रीढ़ और शरीर के संतुलन पर असर पड़ सकता है।</p>
+          </article>
+          <article class="early-card reveal">
+            <div class="early-card__top"><span class="early-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20a6 6 0 0 1 12 0M14 20a4.5 4.5 0 0 1 7-3.8"/></svg></span><span class="early-card__num">04</span></div>
+            <h3>आत्मविश्वास और सामाजिक भागीदारी</h3>
+            <p>स्कूल, दोस्तों और खेलकूद में भाग लेने में कठिनाई बच्चे के आत्मविश्वास को प्रभावित कर सकती है।</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 06 — CARE OPTIONS -->
+    <section class="step step--care" id="step-care" aria-labelledby="step-care-title">
+      <div class="wrap">
+        <header class="head reveal">
+          <span class="step__badge">Step 06</span>
+          <h2 class="title" id="step-care-title">दवाइयां, Doctor बदल-बदलकर थक गए? <span class="hl">Physiotherapy के साथ</span> विशेषज्ञ की सलाह से अन्य देखभाल विकल्प भी समझें।</h2>
+        </header>
+        <div class="care-grid">
+          <article class="care-card reveal">
+            <span class="care-card__num">01</span>
+            <span class="care-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3v6a4 4 0 0 0 8 0V3"/><path d="M10 13v3a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="12" r="2"/></svg></span>
+            <h3>विशेषज्ञ डॉक्टर की सलाह</h3>
+            <p>नियमित Medical Assessment, सही Diagnosis और डॉक्टर द्वारा सुझाई गई उपचार योजना।</p>
+          </article>
+          <article class="care-card reveal">
+            <span class="care-card__num">02</span>
+            <span class="care-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><path d="M4 9l8 1 8-1M12 10v5l-3 7M12 15l3 7"/></svg></span>
+            <h3>Physiotherapy</h3>
+            <p>बच्चे की क्षमता और ज़रूरत के अनुसार Movement, Mobility, Balance और दैनिक गतिविधियों पर काम करना।</p>
+          </article>
+          <article class="care-card reveal">
+            <span class="care-card__num">03</span>
+            <span class="care-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 11h16M9 16l2 2 4-4"/></svg></span>
+            <h3>नियमित देखभाल</h3>
+            <p>बच्चे की प्रगति की निगरानी, घर पर उचित सहयोग और Rehabilitation Plan का पालन।</p>
+          </article>
+          <article class="care-card care-card--ayur reveal">
+            <span class="care-card__num">04</span>
+            <span class="care-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 21c0-8 4-14 14-16-1 9-6 14-14 16zm0 0l7-7"/></svg></span>
+            <h3>Ayurveda और NeuroVira</h3>
+            <p>आयुर्वेदिक उत्पादों या सप्लीमेंट्स पर विचार करने से पहले बच्चे के treating doctor से सलाह लें।</p>
+          </article>
+        </div>
+        <div class="care-product reveal">
+          <div class="care-product__pics" aria-hidden="true">
+            <img src="assets/products/1.jpeg" alt="" width="1086" height="1448" loading="lazy">
+            <img src="assets/products/2.jpeg" alt="" width="1205" height="1305" loading="lazy">
+          </div>
+          <div class="care-product__body">
+            <h3>NeuroVira Syrup + Powder</h3>
+            <p>Physiotherapy और डॉक्टर द्वारा निर्धारित उपचार जारी रखें। NeuroVira उनका विकल्प नहीं है और यह किसी बीमारी का इलाज नहीं है। इसके उपयोग और उपयुक्तता के बारे में qualified healthcare professional से सलाह लें।</p>
+            <button type="button" class="btn btn--orange btn--lg" data-order-open>NeuroVira के बारे में पूछताछ करें</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ============ 4. JOURNEY (reference: 4 support cards) ============ -->
+  <section class="section section--soft" aria-labelledby="journey-title">
+    <div class="wrap">
+      <header class="head head--center reveal">
+        <span class="pill pill--soft">यह कैसे काम करता है</span>
+        <h2 class="title" id="journey-title">ऑर्डर से आपके <span class="hl">दरवाज़े</span> तक</h2>
+      </header>
+      <ol class="journey">
+        <li class="journey__item reveal">
+          <span class="journey__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span>
+          <h3>फ़ॉर्म भरें</h3>
+          <p>बस आपका पूरा नाम, फ़ोन नंबर और पूरा पता। इतना ही।</p>
+        </li>
+        <li class="journey__item reveal">
+          <span class="journey__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 11l3 3 8-8M20 12v7a2 2 0 01-2 2H6a2 2 0 01-2-2V5a2 2 0 012-2h9"/></svg></span>
+          <h3>हमें जानकारी मिलती है</h3>
+          <p>आपकी जानकारी हम तक पहुँचते ही स्क्रीन पर पुष्टि दिखाई देती है।</p>
+        </li>
+        <li class="journey__item reveal">
+          <span class="journey__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8.1 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg></span>
+          <h3><span class="tag">संपादन योग्य</span> पुष्टि</h3>
+          <p>बताएँ कि पूछताछ के बाद आप कैसे संपर्क करते हैं (जैसे कॉल या WhatsApp संदेश)।</p>
+        </li>
+        <li class="journey__item reveal">
+          <span class="journey__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></span>
+          <h3><span class="tag">संपादन योग्य</span> डिलीवरी</h3>
+          <p>डिलीवरी के पक्के इलाके और समय यहाँ लिखें।</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ 5. INGREDIENTS (reference: dark green, round photos, orange top border) ============ -->
+  <!-- EDIT: photos come from assets/ingredients/. Replace "Ingredient N" with the exact name printed on the label
+       once confirmed (see IMAGE-USAGE-REPORT.md for what each photo appears to show). -->
+  <section class="section section--dark" id="ingredients" aria-labelledby="ingredients-title">
+    <div class="wrap">
+      <header class="head head--center reveal">
+        <span class="pill pill--orange">शुद्ध सामग्री</span>
+        <h2 class="title title--light" id="ingredients-title"><span class="hl-light">Aayurvira</span> में क्या है?</h2>
+      </header>
+      <ul class="ingr-grid swipe" aria-label="सामग्री">
+        <li class="ingr reveal">
+          <figure class="media media--round" data-label="सामग्री 1" data-file="assets/ingredients/1.jpg" data-hint="चौकोर फ़ोटो">
+            <img data-src="assets/ingredients/1.jpg" alt="सूखी जड़ों और ताज़ी हरी पत्तियों के पास लकड़ी के कटोरे में बारीक हल्के भूरे रंग का हर्बल पाउडर" width="421" height="425" loading="lazy" style="object-position:50% 50%">
+          </figure>
+          <h3><span class="tag">पुष्टि करें</span> सामग्री 1</h3>
+          <p><strong>वानस्पतिक नाम</strong> — <span class="tag">संपादन योग्य</span> लेबल से एक पंक्ति का तथ्यात्मक विवरण।</p>
+        </li>
+        <li class="ingr reveal">
+          <figure class="media media--round" data-label="सामग्री 2" data-file="assets/ingredients/2.jpeg" data-hint="चौकोर फ़ोटो">
+            <img data-src="assets/ingredients/2.jpeg" alt="लकड़ी की मेज़ पर मिट्टी के कटोरे में हरी पत्तियों का पाउडर, साथ में ताज़ी पत्तियाँ, हरी फलियाँ और पीतल का चम्मच" width="864" height="1152" loading="lazy" style="object-position:52% 55%">
+          </figure>
+          <h3><span class="tag">पुष्टि करें</span> सामग्री 2</h3>
+          <p><strong>वानस्पतिक नाम</strong> — <span class="tag">संपादन योग्य</span> लेबल से एक पंक्ति का तथ्यात्मक विवरण।</p>
+        </li>
+        <li class="ingr reveal">
+          <figure class="media media--round" data-label="सामग्री 3" data-file="assets/ingredients/3.jpg" data-hint="चौकोर फ़ोटो">
+            <img data-src="assets/ingredients/3.jpg" alt="सफ़ेद पृष्ठभूमि पर हरी बालियों के पास हल्के भूरे आटे का ढेर" width="225" height="225" loading="lazy" style="object-position:50% 50%">
+          </figure>
+          <h3><span class="tag">पुष्टि करें</span> सामग्री 3</h3>
+          <p><strong>वानस्पतिक नाम</strong> — <span class="tag">संपादन योग्य</span> लेबल से एक पंक्ति का तथ्यात्मक विवरण।</p>
+        </li>
+        <li class="ingr reveal">
+          <figure class="media media--round" data-label="सामग्री 4" data-file="assets/ingredients/images.jpg" data-hint="चौकोर फ़ोटो">
+            <img data-src="assets/ingredients/images.jpg" alt="मुलायम हरी अंडाकार पत्तियों और लालटेन जैसे हरे फलों के गुच्छों वाला पौधा" width="447" height="447" loading="lazy" style="object-position:50% 50%">
+          </figure>
+          <h3><span class="tag">पुष्टि करें</span> सामग्री 4</h3>
+          <p><strong>वानस्पतिक नाम</strong> — <span class="tag">संपादन योग्य</span> लेबल से एक पंक्ति का तथ्यात्मक विवरण।</p>
+        </li>
+      </ul>
+      <p class="swipe-hint" aria-hidden="true">&larr; स्वाइप करें &rarr;</p>
+    </div>
+  </section>
+
+  <!-- ============ 7. ROUTINE TIMELINE (reference: 4-step journey) ============ -->
+  <section class="section section--fade" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <header class="head head--center reveal">
+        <span class="pill pill--soft">आपकी दिनचर्या</span>
+        <h2 class="title" id="timeline-title">आपकी <span class="hl">Aayurvira</span> दिनचर्या</h2>
+      </header>
+      <ol class="timeline">
+        <li class="timeline__item reveal">
+          <span class="timeline__num">1</span>
+          <div><h3>शुरुआत</h3><p>लेबल पढ़ें और देखें कि यह आपके लिए सही है। अगर पक्का न हो, तो अपने डॉक्टर से पूछें।</p></div>
+        </li>
+        <li class="timeline__item reveal">
+          <span class="timeline__num">2</span>
+          <div><h3>इसे दिनचर्या बनाएँ</h3><p><span class="tag">संपादन योग्य</span> इसे कब लेना है, जैसा लेबल पर छपा है।</p></div>
+        </li>
+        <li class="timeline__item reveal">
+          <span class="timeline__num">3</span>
+          <div><h3>नियमित रहें</h3><p>लेबल पर दिए निर्देशों के अनुसार, बिना दिन छोड़े इस्तेमाल करें।</p></div>
+        </li>
+        <li class="timeline__item reveal">
+          <span class="timeline__num">4</span>
+          <div><h3><span class="tag">संपादन योग्य</span> कोर्स की अवधि</h3><p>सुझाई गई अवधि तभी लिखें, जब वह लेबल पर दी गई हो।</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ 8. PRODUCT VIEW (real product photos from assets/products/) ============ -->
+  <!-- Names and sizes are copied from the pack labels. Click a product to switch; click the big photo to enlarge. -->
+  <section class="section section--mint" id="product-view" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <header class="head head--center reveal">
+        <span class="pill pill--soft">उत्पाद</span>
+        <h2 class="title" id="gallery-title">मिलिए <span class="hl">Neuro Vira</span> से</h2>
+        <p class="lead">तीन रूप: सिरप, पाउडर और नाभि तेल। पैक देखने के लिए कोई उत्पाद चुनें, और पूरा लेबल देखने के लिए फ़ोटो पर टैप करें।</p>
+      </header>
+      <div class="pv reveal">
+        <button type="button" class="pv__stage" id="pv-stage" aria-label="फ़ोटो बड़ी करें">
+          <img id="pv-main" src="assets/products/1.jpeg" alt="Aayurvira Wellness का Neuro Vira आयुर्वेदिक सिरप, सफ़ेद लेबल वाली 200 ml की भूरी बोतल, सामने से" width="1086" height="1448" loading="lazy">
+          <span class="pv__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+        </button>
+        <div class="pv__info">
+          <p class="pv__brand">Neuro Vira</p>
+          <h3 class="pv__name" id="pv-name" aria-live="polite">आयुर्वेदिक सिरप</h3>
+          <p class="pv__size" id="pv-size">200 ml बोतल</p>
+          <ul class="pv__thumbs" aria-label="उत्पाद चुनें">
+            <li><button type="button" class="pv__thumb is-active" aria-pressed="true" data-src="assets/products/1.jpeg" data-w="1086" data-h="1448" data-name="आयुर्वेदिक सिरप" data-size="200 ml बोतल" data-alt="Aayurvira Wellness का Neuro Vira आयुर्वेदिक सिरप, सफ़ेद लेबल वाली 200 ml की भूरी बोतल, सामने से">
+              <img src="assets/products/1.jpeg" alt="" width="1086" height="1448" loading="lazy">
+              <span><strong>आयुर्वेदिक सिरप</strong><small>200 ml बोतल</small></span>
+            </button></li>
+            <li><button type="button" class="pv__thumb" aria-pressed="false" data-src="assets/products/2.jpeg" data-w="1205" data-h="1305" data-name="आयुर्वेदिक पाउडर" data-size="100 gm जार" data-alt="Aayurvira Wellness का Neuro Vira आयुर्वेदिक पाउडर, लेबल वाला 100 gm का सफ़ेद जार, सामने से">
+              <img src="assets/products/2.jpeg" alt="" width="1205" height="1305" loading="lazy">
+              <span><strong>आयुर्वेदिक पाउडर</strong><small>100 gm जार</small></span>
+            </button></li>
+            <li><button type="button" class="pv__thumb" aria-pressed="false" data-src="assets/products/3.jpeg" data-w="1177" data-h="1337" data-name="आयुर्वेदिक नाभि तेल" data-size="30 ml ड्रॉपर बोतल" data-alt="Aayurvira Wellness का Neuro Vira आयुर्वेदिक नाभि तेल, लेबल वाली 30 ml की सफ़ेद ड्रॉपर बोतल, सामने से">
+              <img src="assets/products/3.jpeg" alt="" width="1177" height="1337" loading="lazy">
+              <span><strong>आयुर्वेदिक नाभि तेल</strong><small>30 ml ड्रॉपर बोतल</small></span>
+            </button></li>
+          </ul>
+          <div class="pv__actions">
+            <button type="button" class="btn btn--orange" data-order-open>Order करें</button>
+            <a href="#order" class="btn btn--ghost-green">अभी पूछताछ करें</a>
+            <a href="#ingredients" class="btn btn--ghost-green">सामग्री देखें</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 10b. NEUROVIRA ORDER CTA (opens the order enquiry pop-up) ============ -->
+  <section class="order-cta" id="order-cta" aria-labelledby="order-cta-title">
+    <div class="wrap">
+      <div class="order-cta__card reveal">
+        <div class="order-cta__pics" aria-hidden="true">
+          <img src="assets/products/1.jpeg" alt="" width="1086" height="1448" loading="lazy">
+          <img src="assets/products/2.jpeg" alt="" width="1205" height="1305" loading="lazy">
+        </div>
+        <div class="order-cta__body">
+          <h2 class="order-cta__title" id="order-cta-title">NeuroVira Syrup + Powder</h2>
+          <ul class="order-cta__perks">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>FREE Consultation</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>COD</li>
+          </ul>
+          <p class="order-cta__note">कंसल्टेशन और COD की उपलब्धता की पुष्टि हमारी टीम संपर्क करते समय करेगी।</p>
+        </div>
+        <button type="button" class="btn btn--orange btn--lg order-cta__btn" data-order-open>Order करें</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 11. CUSTOMER ENQUIRY FORM (Full name + Mobile number) ============ -->
+  <section class="section section--dark" id="order" aria-labelledby="order-title">
+    <div class="wrap wrap--narrow">
+      <header class="head head--center reveal">
+        <span class="pill pill--orange">पूछताछ</span>
+        <h2 class="title title--light" id="order-title">आज ही <span class="hl-light">Aayurvira</span> पाएँ</h2>
+        <p class="lead lead--light">अपना नाम, फ़ोन नंबर और पता दें, हमारी टीम आपसे संपर्क करेगी।</p>
+      </header>
+
+      <!-- EDIT: replace with your real, confirmed delivery / payment / support terms -->
+      <ul class="tiles reveal">
+        <li><span class="tiles__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></span><span><span class="tag">बदलें</span> डिलीवरी</span></li>
+        <li><span class="tiles__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span><span><span class="tag">बदलें</span> भुगतान</span></li>
+        <li><span class="tiles__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 18v-6a9 9 0 0118 0v6"/><path d="M21 19a2 2 0 01-2 2h-1v-6h3zM3 19a2 2 0 002 2h1v-6H3z"/></svg></span><span><span class="tag">बदलें</span> सहायता</span></li>
+      </ul>
+
+      <form class="order-form reveal" id="order-form" novalidate aria-describedby="form-status">
+        <div class="order-form__head field--full">
+          <span class="order-form__cart" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span>
+          <div><h3>अपनी जानकारी भरें</h3><p>सभी फ़ील्ड भरना ज़रूरी है</p></div>
+        </div>
+
+        <div class="field field--full">
+          <label for="f-name">पूरा नाम <span aria-hidden="true">*</span></label>
+          <input id="f-name" name="name" type="text" autocomplete="name" autocapitalize="words" enterkeyhint="next" required minlength="2" maxlength="80" placeholder="आपका पूरा नाम">
+          <p class="field__error" id="e-name"></p>
+        </div>
+
+        <div class="field field--full">
+          <label for="f-mobile">मोबाइल नंबर <span aria-hidden="true">*</span></label>
+          <div class="input-prefix">
+            <span aria-hidden="true">+91</span>
+            <input id="f-mobile" name="mobile" type="tel" inputmode="numeric" pattern="[0-9]*" autocomplete="tel-national" enterkeyhint="send" required maxlength="16" placeholder="10 अंकों का मोबाइल नंबर">
+          </div>
+          <p class="field__error" id="e-mobile"></p>
+        </div>
+
+        <!-- Honeypot: hidden from people. Do not remove. -->
+        <div class="hp" aria-hidden="true">
+          <label for="f-website">इस फ़ील्ड को खाली छोड़ें</label>
+          <input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <button type="submit" class="btn btn--orange btn--lg btn--block field--full" id="submit-btn">
+          <span class="btn__label">जमा करें</span>
+          <span class="spinner" aria-hidden="true"></span>
+        </button>
+
+        <div class="form-status field--full" id="form-status" role="status" aria-live="polite" hidden></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ 12b. BRAND MESSAGE (company's own words, not a customer review) ============ -->
+  <section class="section section--mint" id="families" aria-labelledby="families-title">
+    <div class="wrap wrap--narrow">
+      <article class="family-note reveal">
+        <span class="family-note__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.4-9.3-9A5.2 5.2 0 0112 6.5 5.2 5.2 0 0121.3 12C19 16.6 12 21 12 21z"/></svg></span>
+        <span class="pill pill--soft">Aayurvira Wellness</span>
+        <h2 class="title" id="families-title">हर <span class="hl">परिवार</span> के साथ</h2>
+        <p class="family-note__text">हम जानते हैं कि हर माता-पिता के लिए अपने बच्चे की देखभाल सबसे ज़रूरी है। Aayurvira Wellness में हम पारंपरिक आयुर्वेदिक सामग्री से उत्पाद बनाते हैं और साफ़ बताते हैं कि उनमें क्या है।</p>
+        <p class="family-note__text">अपने बच्चे के स्वास्थ्य से जुड़े किसी भी फ़ैसले से पहले डॉक्टर या थेरेपिस्ट से सलाह ज़रूर लें — और कोई सवाल हो, तो हमसे पूछताछ फ़ॉर्म के ज़रिए बात करें।</p>
+        <a href="#order" class="btn btn--orange">पूछताछ फ़ॉर्म भरें</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 13. TESTIMONIALS — PLACEHOLDER ============ -->
+  <!-- ONLY genuine Aayurvira customers, with written permission for name/photo. Copy the <template> per review.
+       To hide until then, add `hidden` to the <section>. -->
+  <section class="section section--mint" id="reviews" aria-labelledby="reviews-title" hidden>
+    <div class="wrap">
+      <header class="head head--center reveal">
+        <span class="pill pill--soft">असली ग्राहक</span>
+        <h2 class="title" id="reviews-title"><span class="hl">ग्राहकों</span> के अनुभव</h2>
+      </header>
+      <div class="placeholder-note placeholder-note--center reveal" role="note">
+        <span class="tag">नमूना</span>
+        <p>अभी कोई समीक्षा नहीं है। यहाँ सिर्फ़ Aayurvira के असली ग्राहकों की सच्ची समीक्षाएँ, उनकी अनुमति से, दिखाई जाएँगी।</p>
+      </div>
+      <div class="review-grid swipe" id="review-grid"></div>
+      <template id="review-template">
+        <figure class="review">
+          <img class="review__photo" src="" alt="" width="600" height="600" loading="lazy">
+          <div class="review__body">
+            <div class="review__stars" aria-label="5 में से 5 रेटिंग">★★★★★</div>
+            <blockquote class="review__text">ग्राहक के अपने शब्द, बिना बदलाव के।</blockquote>
+            <figcaption class="review__who"><strong>ग्राहक का नाम</strong><span>शहर</span></figcaption>
+          </div>
+        </figure>
+      </template>
+    </div>
+  </section>
+
+  <!-- ============ 14. FAQ ============ -->
+  <section class="section section--faq" id="faq" aria-labelledby="faq-title">
+    <div class="wrap wrap--narrow">
+      <header class="head head--center reveal">
+        <h2 class="title" id="faq-title">आपके सवाल, <span class="hl">हमारे जवाब</span></h2>
+      </header>
+      <div class="accordion reveal">
+        <div class="acc">
+          <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-1" id="faq-b1">मैं ऑर्डर कैसे करूँ?<span class="acc__icon" aria-hidden="true"></span></button></h3>
+          <div class="acc__panel" id="faq-1" role="region" aria-labelledby="faq-b1" hidden><p>इस पेज पर दिए फ़ॉर्म में अपना पूरा नाम, मोबाइल नंबर और पूरा पता भरें, फिर “जमा करें” दबाएँ। जानकारी मिलते ही स्क्रीन पर पुष्टि दिखेगी, और हमारी टीम आपसे संपर्क करेगी।</p></div>
+        </div>
+        <div class="acc">
+          <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-b2">सामग्री की जानकारी कहाँ मिलेगी?<span class="acc__icon" aria-hidden="true"></span></button></h3>
+          <div class="acc__panel" id="faq-2" role="region" aria-labelledby="faq-b2" hidden><p>सामग्री की पूरी सूची उत्पाद के लेबल पर छपी है और इस पेज के “सामग्री” सेक्शन में भी दी गई है।</p></div>
+        </div>
+        <div class="acc">
+          <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-b3">उत्पाद का इस्तेमाल कैसे करें?<span class="acc__icon" aria-hidden="true"></span></button></h3>
+          <div class="acc__panel" id="faq-3" role="region" aria-labelledby="faq-b3" hidden><p>हमेशा उत्पाद के लेबल पर छपे निर्देशों और खुराक का पालन करें। अगर पक्का न हो, तो किसी योग्य स्वास्थ्य विशेषज्ञ से पूछें।</p></div>
+        </div>
+        <div class="acc">
+          <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-b4">क्या इसे दूसरी दवाओं के साथ या गर्भावस्था में इस्तेमाल किया जा सकता है?<span class="acc__icon" aria-hidden="true"></span></button></h3>
+          <div class="acc__panel" id="faq-4" role="region" aria-labelledby="faq-b4" hidden><p>अगर आप गर्भवती हैं, स्तनपान करा रही हैं, कोई दवा ले रहे हैं, आपको कोई बीमारी है, या आप बच्चे के लिए खरीद रहे हैं, तो इस्तेमाल से पहले किसी योग्य स्वास्थ्य विशेषज्ञ से बात करें।</p></div>
+        </div>
+        <div class="acc">
+          <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-5" id="faq-b5">भुगतान के कौन-से तरीके उपलब्ध हैं?<span class="acc__icon" aria-hidden="true"></span></button></h3>
+          <div class="acc__panel" id="faq-5" role="region" aria-labelledby="faq-b5" hidden><p><span class="tag">संपादन योग्य</span> भुगतान के पक्के विकल्प यहाँ लिखें।</p></div>
+        </div>
+        <div class="acc">
+          <h3 class="acc__h"><button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-6" id="faq-b6">डिलीवरी में कितना समय लगता है?<span class="acc__icon" aria-hidden="true"></span></button></h3>
+          <div class="acc__panel" id="faq-6" role="region" aria-labelledby="faq-b6" hidden><p><span class="tag">संपादन योग्य</span> डिलीवरी के पक्के इलाके और समय यहाँ लिखें।</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <a href="#home" class="brand" aria-label="Aayurvira Wellness — ऊपर जाएँ">
+        <img class="brand__logo" data-src="assets/logo/aayurvira-logo.png" alt="Aayurvira Wellness लोगो" width="180" height="48">
+        <span class="brand__text" aria-hidden="true">
+          <span class="brand__name">Aayurvira</span>
+          <span class="brand__sub">आयुर्वेदिक वेलनेस</span>
+        </span>
+      </a>
+      <p>सोच-समझकर बनाया गया आयुर्वेदिक वेलनेस।</p>
+    </div>
+    <nav class="footer__col" aria-label="फ़ुटर मेनू">
+      <h2 class="footer__h">जानें</h2>
+      <ul>
+        <li><a href="#home">होम</a></li>
+        <li><a href="#about">हमारे बारे में</a></li>
+        <li><a href="#awareness">जागरूकता के 6 चरण</a></li>
+        <li><a href="#ingredients">सामग्री</a></li>
+        <li><a href="#product-view">उत्पाद</a></li>
+        <li><a href="#order">पूछताछ</a></li>
+        <li><a href="#faq">सवाल-जवाब</a></li>
+      </ul>
+    </nav>
+    <div class="footer__col">
+      <h2 class="footer__h">नीतियाँ</h2>
+      <ul>
+        <li><button type="button" class="link-btn" data-dialog="dlg-privacy">गोपनीयता नीति</button></li>
+        <li><button type="button" class="link-btn" data-dialog="dlg-terms">नियम और शर्तें</button></li>
+        <li><button type="button" class="link-btn" data-dialog="dlg-shipping">शिपिंग और रिटर्न नीति</button></li>
+        <li><button type="button" class="link-btn" data-dialog="dlg-disclaimer">उत्पाद अस्वीकरण</button></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer__disclaimer">
+    <p><strong>अस्वीकरण:</strong> यह उत्पाद किसी भी बीमारी की पहचान, इलाज, उपचार या रोकथाम के लिए नहीं है। परिणाम हर व्यक्ति में अलग हो सकते हैं। इस्तेमाल से पहले किसी योग्य स्वास्थ्य विशेषज्ञ से सलाह लें, ख़ासकर अगर आप गर्भवती हैं, स्तनपान करा रही हैं, कोई दवा ले रहे हैं, आपको कोई बीमारी है, या आप बच्चे के लिए खरीद रहे हैं।</p>
+  </div>
+  <div class="wrap footer__bottom">
+    <p>&copy; <span id="year">2026</span> Aayurvira Wellness. सर्वाधिकार सुरक्षित।</p>
+  </div>
+</footer>
+
+<!-- ============ POLICY DIALOGS (EDIT with your legal content) ============ -->
+<dialog class="dialog" id="dlg-privacy" aria-labelledby="dlg-privacy-t">
+  <div class="dialog__inner">
+    <h2 id="dlg-privacy-t">गोपनीयता नीति</h2>
+    <p class="editable-note"><span class="tag">संपादन योग्य</span> वेबसाइट लाइव करने से पहले अपनी अंतिम गोपनीयता नीति की जाँच करवा लें।</p>
+    <p>जब आप पूछताछ फ़ॉर्म या ऑर्डर पूछताछ फ़ॉर्म जमा करते हैं, तो हम आपका पूरा नाम, मोबाइल नंबर, पूरा पता, फ़ॉर्म जमा करने की तारीख और समय, और (ऑर्डर पूछताछ में) आपकी सहमति दर्ज करते हैं। हम इस जानकारी का इस्तेमाल सिर्फ़ आपकी पूछताछ का जवाब देने के लिए करते हैं। यह एक Google Sheet में रखी जाती है, जिसे सिर्फ़ Aayurvira Wellness देख सकता है। हम आपकी निजी जानकारी नहीं बेचते।</p>
+    <p>अपनी जानकारी की कॉपी माँगने, या उसे ठीक करवाने या हटवाने के लिए, इस पेज पर दिए पूछताछ फ़ॉर्म से हमें संदेश भेजें।</p>
+    <button type="button" class="btn btn--green" data-close>बंद करें</button>
+  </div>
+</dialog>
+<dialog class="dialog" id="dlg-terms" aria-labelledby="dlg-terms-t">
+  <div class="dialog__inner">
+    <h2 id="dlg-terms-t">नियम और शर्तें</h2>
+    <p class="editable-note"><span class="tag">संपादन योग्य</span> अपने व्यवसाय का कानूनी नाम, पंजीकृत पता और बिक्री की पूरी शर्तें यहाँ लिखें।</p>
+    <p>इस वेबसाइट पर ऑर्डर देना खरीदने का अनुरोध है। भेजने से पहले ऑर्डर की पुष्टि के लिए हम आपसे संपर्क कर सकते हैं। कीमतें भारतीय रुपये (INR) में दिखाई जाती हैं।</p>
+    <button type="button" class="btn btn--green" data-close>बंद करें</button>
+  </div>
+</dialog>
+<dialog class="dialog" id="dlg-shipping" aria-labelledby="dlg-shipping-t">
+  <div class="dialog__inner">
+    <h2 id="dlg-shipping-t">शिपिंग और रिटर्न नीति</h2>
+    <p class="editable-note"><span class="tag">संपादन योग्य</span> डिलीवरी के पक्के इलाके, समय, शिपिंग शुल्क, और रिटर्न व रिफ़ंड के नियम यहाँ लिखें।</p>
+    <button type="button" class="btn btn--green" data-close>बंद करें</button>
+  </div>
+</dialog>
+<dialog class="dialog" id="dlg-disclaimer" aria-labelledby="dlg-disclaimer-t">
+  <div class="dialog__inner">
+    <h2 id="dlg-disclaimer-t">उत्पाद अस्वीकरण</h2>
+    <p>Aayurvira Wellness के उत्पाद किसी भी बीमारी की पहचान, इलाज, उपचार या रोकथाम के लिए नहीं हैं, और ये डॉक्टर की सलाह या बताए गए इलाज का विकल्प नहीं हैं। अपने डॉक्टर से बात किए बिना बताया गया कोई भी इलाज न बंद करें, न बदलें।</p>
+    <p>परिणाम हर व्यक्ति में अलग हो सकते हैं। इस्तेमाल से पहले लेबल पढ़ें और उस पर छपे निर्देशों का पालन करें। अगर आप गर्भवती हैं, स्तनपान करा रही हैं, कोई दवा ले रहे हैं, आपको कोई बीमारी है, या आप बच्चे के लिए खरीद रहे हैं, तो इस्तेमाल से पहले किसी योग्य स्वास्थ्य विशेषज्ञ से सलाह लें। बच्चों की पहुँच से दूर रखें।</p>
+    <button type="button" class="btn btn--green" data-close>बंद करें</button>
+  </div>
+</dialog>
+
+<!-- Product View photo viewer -->
+<dialog class="lightbox" id="lightbox" aria-label="उत्पाद की फ़ोटो">
+  <button type="button" class="lightbox__close" data-close aria-label="फ़ोटो बंद करें">&times;</button>
+  <img class="lightbox__img" alt="">
+  <p class="lightbox__cap"></p>
+</dialog>
+
+<!-- ============ NEUROVIRA ORDER ENQUIRY POP-UP ============ -->
+<dialog class="dialog order-dialog" id="order-dialog" aria-labelledby="od-title">
+  <div class="dialog__inner">
+    <button type="button" class="order-dialog__close" data-close aria-label="फ़ॉर्म बंद करें">&times;</button>
+
+    <div class="order-dialog__view" id="od-view">
+      <!-- Welcome mode header: shown only when the pop-up opens automatically for a new visitor -->
+      <div class="od-welcome" id="od-welcome" hidden>
+        <div class="od-welcome__brand">
+          <img class="od-welcome__logo" data-src="assets/logo/aayurvira-logo.png" alt="Aayurvira Wellness लोगो" width="180" height="48">
+          <span class="od-welcome__mark" aria-hidden="true">
+            <span class="od-welcome__name">Aayurvira</span>
+            <span class="od-welcome__sub">Wellness · आयुर्वेदिक वेलनेस</span>
+          </span>
+        </div>
+        <h2 id="od-welcome-title">आपका स्वागत है!</h2>
+        <p>बेहतर जानकारी और व्यक्तिगत मार्गदर्शन के लिए अपनी जानकारी साझा करें।</p>
+      </div>
+
+      <div class="order-dialog__head" id="od-head">
+        <span class="pill pill--orange pill--sm">FREE Consultation · COD</span>
+        <h2 id="od-title">NeuroVira Syrup + Powder के लिए ऑर्डर पूछताछ</h2>
+        <p>यह ऑर्डर पूछताछ है, ऑर्डर की पुष्टि नहीं। हमारी टीम आपसे संपर्क करके आगे की जानकारी देगी।</p>
+      </div>
+
+      <form class="od-form" id="od-form" novalidate>
+        <div class="field">
+          <label for="od-name">पूरा नाम <span aria-hidden="true">*</span></label>
+          <input id="od-name" name="name" type="text" autocomplete="name" autocapitalize="words" enterkeyhint="next" required minlength="2" maxlength="80" placeholder="आपका पूरा नाम">
+          <p class="field__error" id="e-od-name"></p>
+        </div>
+
+        <div class="field">
+          <label for="od-mobile">मोबाइल नंबर <span aria-hidden="true">*</span></label>
+          <div class="input-prefix">
+            <span aria-hidden="true">+91</span>
+            <input id="od-mobile" name="mobile" type="tel" inputmode="numeric" pattern="[0-9]*" autocomplete="tel-national" enterkeyhint="send" required maxlength="16" placeholder="10 अंकों का मोबाइल नंबर">
+          </div>
+          <p class="field__error" id="e-od-mobile"></p>
+        </div>
+
+        <!-- Honeypot: hidden from people. Do not remove. -->
+        <div class="hp" aria-hidden="true">
+          <label for="od-website">इस फ़ील्ड को खाली छोड़ें</label>
+          <input id="od-website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <button type="submit" class="btn btn--orange btn--lg btn--block" id="od-submit">
+          <span class="btn__label">ऑर्डर पूछताछ भेजें</span>
+          <span class="spinner" aria-hidden="true"></span>
+        </button>
+
+        <div class="form-status" id="od-status" role="status" aria-live="polite" hidden></div>
+      </form>
+    </div>
+
+    <div class="od-success" id="od-success" tabindex="-1" hidden>
+      <span class="od-success__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span>
+      <h2>धन्यवाद!</h2>
+      <p id="od-success-text">आपकी NeuroVira Syrup + Powder की ऑर्डर पूछताछ सफलतापूर्वक प्राप्त हो गई है। हमारी टीम आपसे संपर्क करेगी।</p>
+      <button type="button" class="btn btn--green" data-close>बंद करें</button>
+    </div>
+  </div>
+</dialog>
+
+<!-- Mobile sticky order bar (shown on small screens after scrolling past the hero) -->
+<div class="order-bar" id="order-bar">
+  <div class="order-bar__text">
+    <strong>NeuroVira Syrup + Powder</strong>
+    <span>FREE Consultation · COD</span>
+  </div>
+  <button type="button" class="btn btn--orange order-bar__btn" data-order-open>Order करें</button>
+</div>
+
+<button type="button" class="to-top" id="to-top" aria-label="ऊपर जाएँ">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg>
+</button>
+
+<script src="script.js" defer></script>
+</body>
+</html>
