@@ -96,53 +96,6 @@
     </div>
   </section>
 
-  <!-- ============ 2. WHY AAYURVIRA (reference: image cards with badge + title + icon row) ============ -->
-  <section class="section section--leaf" id="about" aria-labelledby="about-title">
-    <div class="wrap">
-      <header class="head reveal">
-        <span class="pill pill--soft">Aayurvira क्यों</span>
-        <h2 class="title" id="about-title">आयुर्वेदिक वेलनेस, जिसे आप <span class="hl">समझ सकें</span></h2>
-        <!-- EDIT: replace with your factual brand story. Do not add history or credentials you can't verify. -->
-        <p class="lead">Aayurvira Wellness एक आयुर्वेदिक वेलनेस ब्रांड है। हम सोच-समझकर उत्पाद तैयार करते हैं और साफ़-साफ़ बताते हैं कि उनमें क्या है।</p>
-      </header>
-
-      <div class="why-grid">
-        <article class="why-card reveal">
-          <figure class="media why-card__img why-card__img--product" data-label="Neuro Vira सिरप" data-file="assets/products/neuro-vira-syrup-v2.jpg" data-hint="उत्पाद की फ़ोटो">
-            <img data-src="assets/products/neuro-vira-syrup-v2.jpg" alt="Aayurvira Wellness का Neuro Vira आयुर्वेदिक सिरप, सफ़ेद लेबल वाली 200 ml की भूरी बोतल" width="864" height="1152" loading="lazy">
-            <span class="why-card__badge">#1</span>
-            <h3 class="why-card__title">आयुर्वेद से जुड़ा</h3>
-          </figure>
-          <div class="why-card__copy">
-            <span class="icon-dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 21c0-8 4-14 14-16-1 9-6 14-14 16zm0 0l7-7"/></svg></span>
-            <p>हमारे उत्पादों में पारंपरिक आयुर्वेदिक पद्धति की सामग्री इस्तेमाल होती है।</p>
-          </div>
-        </article>
-        <article class="why-card reveal">
-          <figure class="media why-card__img why-card__img--product" data-label="Neuro Vira पाउडर" data-file="assets/products/2.jpeg" data-hint="उत्पाद की फ़ोटो">
-            <img data-src="assets/products/2.jpeg" alt="Aayurvira Wellness का Neuro Vira आयुर्वेदिक पाउडर, लेबल वाला 100 gm का सफ़ेद जार" width="1205" height="1305" loading="lazy">
-            <span class="why-card__badge">#2</span>
-            <h3 class="why-card__title">सामग्री, जिसे आप पढ़ सकें</h3>
-          </figure>
-          <div class="why-card__copy">
-            <span class="icon-dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span>
-            <p>हर सामग्री पैक पर और इस पेज पर लिखी है।</p>
-          </div>
-        </article>
-        <article class="why-card reveal">
-          <figure class="media why-card__img why-card__img--product" data-label="Neuro Vira नाभि तेल" data-file="assets/products/3.jpeg" data-hint="उत्पाद की फ़ोटो">
-            <img data-src="assets/products/3.jpeg" alt="Aayurvira Wellness का Neuro Vira आयुर्वेदिक नाभि तेल, लेबल वाली 30 ml की सफ़ेद ड्रॉपर बोतल" width="1177" height="1337" loading="lazy">
-            <span class="why-card__badge">#3</span>
-            <h3 class="why-card__title">रोज़ की दिनचर्या के लिए</h3>
-          </figure>
-          <div class="why-card__copy">
-            <span class="icon-dot" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
-            <p>आपके दिन में आसानी से शामिल हो जाए। लेबल पर दिए निर्देशों का पालन करें।</p>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
 
   <!-- ============ 3b. SIX-STEP AWARENESS JOURNEY (educational, not a diagnosis) ============ -->
   <div class="aware" id="awareness">
@@ -508,6 +461,49 @@
             <h3>Ayurveda और NeuroVira</h3>
             <p>आयुर्वेदिक उत्पादों या सप्लीमेंट्स पर विचार करने से पहले बच्चे के treating doctor से सलाह लें।</p>
           </article>
+        </div>
+        <!-- Aayurvira क्यों — moved here from its own section (2026-12-23). id="about" keeps the "हमारे बारे में" menu links working. -->
+        <div class="care-why" id="about" aria-labelledby="about-title">
+          <header class="care-why__head reveal">
+            <span class="pill pill--soft">Aayurvira क्यों</span>
+            <h3 class="care-why__title" id="about-title">आयुर्वेदिक वेलनेस, जिसे आप <span class="hl">समझ सकें</span></h3>
+            <p class="care-why__lead">Aayurvira Wellness एक आयुर्वेदिक वेलनेस ब्रांड है। हम सोच-समझकर उत्पाद तैयार करते हैं और साफ़-साफ़ बताते हैं कि उनमें क्या है।</p>
+          </header>
+          <div class="showcase-grid">
+          <article class="showcase-card reveal">
+            <figure class="media showcase-card__img" data-label="Neuro Vira सिरप" data-file="assets/products/neuro-vira-syrup-v2.jpg" data-hint="उत्पाद की फ़ोटो">
+              <img data-src="assets/products/neuro-vira-syrup-v2.jpg" alt="Aayurvira Wellness का Neuro Vira आयुर्वेदिक सिरप, सफ़ेद लेबल वाली 200 ml की भूरी बोतल" width="864" height="1152" loading="lazy">
+            </figure>
+            <div class="showcase-card__body">
+              <span class="showcase-card__num">01</span>
+              <span class="showcase-card__product">Neuro Vira सिरप</span>
+              <h4 class="showcase-card__title">आयुर्वेद से जुड़ा</h4>
+              <p>हमारे उत्पादों में पारंपरिक आयुर्वेदिक पद्धति की सामग्री इस्तेमाल होती है।</p>
+            </div>
+          </article>
+          <article class="showcase-card reveal">
+            <figure class="media showcase-card__img" data-label="Neuro Vira पाउडर" data-file="assets/products/2.jpeg" data-hint="उत्पाद की फ़ोटो">
+              <img data-src="assets/products/2.jpeg" alt="Aayurvira Wellness का Neuro Vira आयुर्वेदिक पाउडर, लेबल वाला 100 gm का सफ़ेद जार" width="1205" height="1305" loading="lazy">
+            </figure>
+            <div class="showcase-card__body">
+              <span class="showcase-card__num">02</span>
+              <span class="showcase-card__product">Neuro Vira पाउडर</span>
+              <h4 class="showcase-card__title">सामग्री, जिसे आप पढ़ सकें</h4>
+              <p>हर सामग्री पैक पर और इस पेज पर लिखी है।</p>
+            </div>
+          </article>
+          <article class="showcase-card reveal">
+            <figure class="media showcase-card__img" data-label="Neuro Vira नाभि तेल" data-file="assets/products/3.jpeg" data-hint="उत्पाद की फ़ोटो">
+              <img data-src="assets/products/3.jpeg" alt="Aayurvira Wellness का Neuro Vira आयुर्वेदिक नाभि तेल, लेबल वाली 30 ml की सफ़ेद ड्रॉपर बोतल" width="1177" height="1337" loading="lazy">
+            </figure>
+            <div class="showcase-card__body">
+              <span class="showcase-card__num">03</span>
+              <span class="showcase-card__product">Neuro Vira नाभि तेल</span>
+              <h4 class="showcase-card__title">रोज़ की दिनचर्या के लिए</h4>
+              <p>आपके दिन में आसानी से शामिल हो जाए। लेबल पर दिए निर्देशों का पालन करें।</p>
+            </div>
+          </article>
+          </div>
         </div>
         <div class="care-product reveal">
           <div class="care-product__pics" aria-hidden="true">
