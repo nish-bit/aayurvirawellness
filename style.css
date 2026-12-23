@@ -799,3 +799,6 @@ h1, h2, h3 { overflow-wrap: break-word; }
   .order-dialog__close { position: sticky; float: right; top: 0; margin: -.3rem -.2rem 0 0; }
   .od-form .btn--lg { min-height: 52px; }
 }
+
+/* Hero without text (2026-12-23): poster only, centred */
+.hero__grid--poster-only { grid-template-columns: 1fr; justify-items: center; min-height: 0; }
