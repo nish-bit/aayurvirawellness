@@ -654,3 +654,31 @@ document.addEventListener("DOMContentLoaded", () => {
   initMilestones();
   initStepNav();
 });
+
+
+/* ============ Step 06 statistics count-up (2026-12-25) ============
+   Runs only for verified, visible stat cards. Final text is already in the HTML,
+   so the number is correct even without JavaScript or with reduced motion. */
+(() => {
+  const nums = [...document.querySelectorAll('.stat-card[data-verified="true"] .stat-card__num[data-count-to]')]
+    .filter((el) => !el.closest("[hidden]"));
+  if (!nums.length || window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const run = (el) => {
+    const to = Number(el.dataset.countTo);
+    const from = Number(el.dataset.countFrom || 0);
+    const finalText = el.textContent;
+    const t0 = performance.now(), dur = 1400;
+    const tick = (t) => {
+      const p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+      const v = Math.round(e * to);
+      el.textContent = el.hasAttribute("data-range") ? from + "–" + Math.max(from, v) : fmt(v) + (el.dataset.suffix || "");
+      if (p < 1) requestAnimationFrame(tick); else el.textContent = finalText;
+    };
+    requestAnimationFrame(tick);
+  };
+  const io = new IntersectionObserver((entries, obs) => {
+    entries.forEach((en) => { if (en.isIntersecting) { run(en.target); obs.unobserve(en.target); } });
+  }, { threshold: 0.6 });
+  nums.forEach((el) => io.observe(el));
+})();

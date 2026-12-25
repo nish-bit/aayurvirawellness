@@ -822,3 +822,36 @@ h1, h2, h3 { overflow-wrap: break-word; }
 @media (min-width: 600px) { .showcase-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1000px) { .showcase-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; } }
 @media (prefers-reduced-motion: reduce) { .showcase-card, .showcase-card__img img { transition: none; } }
+
+/* ============ Step 06 — trust & credibility blocks (2026-12-25) ============ */
+.trust-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: clamp(22px, 3vw, 32px); }
+.stat-card[data-verified="false"] { display: none; }
+.stat-card { text-align: center; padding: 1.2rem 1rem 1.3rem; background: #fff; border: 1px solid var(--line); border-radius: var(--r-lg); box-shadow: 0 12px 28px -20px rgba(15, 77, 42, .5); }
+.stat-card__num { display: block; font-family: var(--f-head); font-weight: 800; font-size: clamp(2rem, 6vw, 2.8rem); line-height: 1.1; color: var(--green); font-variant-numeric: tabular-nums; }
+.stat-card__label { margin: .4rem 0 .3rem; font-size: 1.05rem; color: var(--orange); }
+.stat-card p { margin: 0; font-size: .9rem; line-height: 1.6; color: var(--muted); }
+@media (max-width: 400px) { .trust-stats { grid-template-columns: 1fr; } }
+@media (min-width: 1000px) { .trust-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; } }
+
+.care-sub { margin-top: clamp(30px, 4.5vw, 46px); }
+.care-sub__head { text-align: center; margin-bottom: 18px; }
+.care-sub__title { margin: 0 0 .35rem; font-size: clamp(1.25rem, 2.8vw, 1.6rem); color: var(--green); }
+.care-sub__head p { margin: 0; color: var(--muted); }
+.care-sub__status { margin: 14px 0 0; text-align: center; font-size: .88rem; color: var(--muted); }
+
+.exp-grid, .expert-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+@media (min-width: 600px) { .exp-grid, .expert-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .exp-grid, .expert-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; } }
+
+.exp-card, .expert-card { min-width: 0; background: #fff; border-radius: var(--r-lg); border: 1px solid var(--line); overflow: hidden; }
+.exp-card--pending, .expert-card--pending { border: 2px dashed var(--line); background: #fbfaf6; box-shadow: none; }
+.exp-card__media { display: grid; place-items: center; aspect-ratio: 16 / 10; background: #f4f1ea; }
+.exp-card__media svg, .expert-card__photo svg { width: 44px; height: 44px; fill: none; stroke: var(--green); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; opacity: .55; }
+.exp-card__note { margin: 0; padding: .85rem 1rem; text-align: center; font-size: .92rem; color: var(--muted); }
+
+.expert-card { padding: 1.3rem 1.1rem 1.35rem; text-align: center; }
+.expert-card__photo { display: grid; place-items: center; width: 84px; height: 84px; margin: 0 auto .8rem; border-radius: 50%; background: #f4f1ea; }
+.expert-card h5 { margin: 0 0 .35rem; font-size: 1.05rem; color: var(--green); }
+.expert-card p { margin: 0; font-size: .9rem; line-height: 1.6; color: var(--muted); }
+
+.care-disclaimer { margin: clamp(26px, 4vw, 38px) 0 0; padding: 1rem 1.2rem; background: var(--mint-2, #eef6ef); border-left: 4px solid var(--green); border-radius: 12px; font-size: .95rem; line-height: 1.75; color: var(--ink); }
