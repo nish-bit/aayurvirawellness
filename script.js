@@ -682,3 +682,12 @@ document.addEventListener("DOMContentLoaded", () => {
   }, { threshold: 0.6 });
   nums.forEach((el) => io.observe(el));
 })();
+
+
+/* ============ Family videos: only one plays at a time (2026-12-25) ============ */
+(() => {
+  const vids = [...document.querySelectorAll(".video-card__video")];
+  vids.forEach((v) => v.addEventListener("play", () => {
+    vids.forEach((o) => { if (o !== v && !o.paused) o.pause(); });
+  }));
+})();

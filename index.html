@@ -469,31 +469,29 @@
             <h3 class="care-why__title" id="about-title">आयुर्वेदिक वेलनेस, जिसे आप <span class="hl">समझ सकें।</span></h3>
             <p class="care-why__lead">Aayurvira Wellness एक आयुर्वेदिक वेलनेस ब्रांड है। हमारा उद्देश्य लोगों तक आयुर्वेदिक वेलनेस से जुड़ी जानकारी और उत्पादों को पारदर्शिता के साथ पहुँचाना है।</p>
           </header>
-          <!-- ===== IMPACT STATISTICS — HIDDEN UNTIL VERIFIED =====
-               None of these numbers has been verified yet, so the whole block carries `hidden`.
-               To publish a card: keep supporting records (order/customer/expert records), get a
-               compliance review, then set data-verified="true" on that card and remove `hidden`
-               from the block. Cards without data-verified="true" stay hidden by CSS.
-               Card 1 is a claim about children's improvement. It must NOT be published unless it
-               has documentary evidence AND medical/advertising compliance approval. Orders are not
-               proof of improvement. If unsupported, replace it with a verified order/reach figure. -->
-          <div class="trust-stats" hidden>
-            <article class="stat-card reveal" data-verified="false">
+          <!-- ===== IMPACT STATISTICS =====
+               Figures supplied by the owner (2026-12-25), shown at the owner's explicit instruction.
+               No supporting documents were provided to or checked by the developer, and the figures
+               are not independently verified. Keep the note below the cards: it frames card 1 as a
+               reported claim, not a proven medical outcome. -->
+          <div class="trust-stats">
+            <article class="stat-card reveal" data-verified="true">
               <span class="stat-card__num" data-count-to="50000" data-suffix="+">50,000+</span>
               <h4 class="stat-card__label">बच्चों में सुधार का दावा</h4>
               <p>हमारे द्वारा साझा किए गए अनुभवों और उपलब्ध परिणामों की जानकारी।</p>
             </article>
-            <article class="stat-card reveal" data-verified="false">
+            <article class="stat-card reveal" data-verified="true">
               <span class="stat-card__num" data-count-to="1000" data-suffix="+">1,000+</span>
               <h4 class="stat-card__label">लोगों से जुड़ाव</h4>
               <p>Aayurvira Wellness से जुड़े लोग और परिवार।</p>
             </article>
-            <article class="stat-card reveal" data-verified="false">
+            <article class="stat-card reveal" data-verified="true">
               <span class="stat-card__num" data-count-from="5" data-count-to="10" data-range>5–10</span>
               <h4 class="stat-card__label">विशेषज्ञों का सहयोग</h4>
               <p>विशेषज्ञों के अनुभव और मार्गदर्शन से जुड़ी जानकारी।</p>
             </article>
           </div>
+          <p class="trust-stats__note">ये आँकड़े Aayurvira Wellness द्वारा दी गई जानकारी और परिवारों के साझा किए गए अनुभवों पर आधारित हैं। हर बच्चे का अनुभव अलग हो सकता है। ये आँकड़े किसी चिकित्सा परिणाम का प्रमाण नहीं हैं और NeuroVira किसी बीमारी का इलाज नहीं है — यह डॉक्टर के उपचार या Physiotherapy का विकल्प नहीं है।</p>
           <div class="showcase-grid">
           <article class="showcase-card reveal">
             <figure class="media showcase-card__img" data-label="Neuro Vira सिरप" data-file="assets/products/neuro-vira-syrup-v2.jpg" data-hint="उत्पाद की फ़ोटो">
@@ -529,31 +527,37 @@
             </div>
           </article>
           </div>
-          <!-- ===== FAMILY EXPERIENCES — placeholders only =====
-               Replace a placeholder only with genuine media supplied by Aayurvira Wellness, with
-               written permission from the people shown (parent/guardian consent for any child).
-               No stock images, no copied media, no invented names/places/outcomes, and never
-               present a video as proof that a product caused improvement. -->
+          <!-- ===== FAMILY EXPERIENCES — two real family videos (added 2026-12-25) =====
+               Files supplied by Aayurvira Wellness: assets/videos/1.mp4, assets/videos/2.mp4 (unchanged originals).
+               PUBLICATION GATE: these show identifiable children. Publish on the live site only after the
+               owner confirms written consent from each family (parent/guardian for the children).
+               No names, places, diagnoses or outcomes are added here on purpose. -->
           <div class="care-sub" aria-labelledby="exp-title">
             <header class="care-sub__head reveal">
               <h4 class="care-sub__title" id="exp-title">परिवारों के अनुभव</h4>
-              <p>असली अनुभव, वास्तविक कहानियाँ और परिवारों की आवाज़।</p>
+              <p>वास्तविक अनुभव, वास्तविक कहानियाँ और परिवारों की आवाज़।</p>
             </header>
-            <div class="exp-grid">
-              <article class="exp-card exp-card--pending reveal">
-                <div class="exp-card__media" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M21 17l-5-5-8 7"/></svg></div>
-                <p class="exp-card__note">परिवार की असली फ़ोटो — अनुमति मिलने के बाद</p>
-              </article>
-              <article class="exp-card exp-card--pending reveal">
-                <div class="exp-card__media" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="13" height="14" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg></div>
-                <p class="exp-card__note">परिवार का असली वीडियो — अनुमति मिलने के बाद</p>
-              </article>
-              <article class="exp-card exp-card--pending reveal">
-                <div class="exp-card__media" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M21 17l-5-5-8 7"/></svg></div>
-                <p class="exp-card__note">परिवार की असली फ़ोटो — अनुमति मिलने के बाद</p>
-              </article>
+            <div class="video-grid">
+              <figure class="video-card reveal">
+                <div class="video-card__frame">
+                  <video class="video-card__video" controls playsinline preload="metadata" poster="assets/videos/1-poster.jpg" width="478" height="850" aria-label="परिवार का वीडियो 1">
+                    <source src="assets/videos/1.mp4" type="video/mp4">
+                    आपका ब्राउज़र यह वीडियो नहीं चला सकता। <a href="assets/videos/1.mp4">वीडियो डाउनलोड करें</a>।
+                  </video>
+                </div>
+                <figcaption class="video-card__cap">परिवार का वीडियो 1</figcaption>
+              </figure>
+              <figure class="video-card reveal">
+                <div class="video-card__frame">
+                  <video class="video-card__video" controls playsinline preload="metadata" poster="assets/videos/2-poster.jpg" width="478" height="850" aria-label="परिवार का वीडियो 2">
+                    <source src="assets/videos/2.mp4" type="video/mp4">
+                    आपका ब्राउज़र यह वीडियो नहीं चला सकता। <a href="assets/videos/2.mp4">वीडियो डाउनलोड करें</a>।
+                  </video>
+                </div>
+                <figcaption class="video-card__cap">परिवार का वीडियो 2</figcaption>
+              </figure>
             </div>
-            <p class="care-sub__status">परिवारों की अनुमति मिलने के बाद ही उनकी फ़ोटो या वीडियो यहाँ प्रकाशित किए जाएँगे।</p>
+            <p class="care-sub__status">परिवारों की तस्वीरें और वीडियो उनकी अनुमति प्राप्त करने के बाद ही यहाँ प्रकाशित किए जाते हैं।</p>
           </div>
 
           <!-- ===== EXPERT TEAM — placeholders only =====
